@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  },
+  "name": "carrefour-scrap",
+  "version": "1.0.0",
+  "description": "",
+  "main": "carrefour-best-prices-scraper.js",
+  "dependencies": {
+    "chromedriver": "^142.0.1",
+    "fast-csv": "^5.0.5",
+    "neo4j-driver": "^6.0.1",
+    "node-fetch": "^3.3.2",
+    "playwright-core": "^1.56.1",
+    "selenium-webdriver": "^4.38.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

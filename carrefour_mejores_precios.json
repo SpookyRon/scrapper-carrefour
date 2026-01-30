@@ -1,0 +1,173 @@
+[
+  {
+    "item": "café soluble",
+    "resultado": {
+      "mejor_opcion": {
+        "producto": "café soluble",
+        "precio": "2.75€",
+        "precio_kg": "19,10 €/kg",
+        "descripción": "Café soluble cappuccino vainilla en sobres Carrefour 8 unidades de 18 g.",
+        "oferta": false,
+        "url": "https://www.carrefour.es/supermercado/cafe-soluble-cappuccino-vainilla-en-sobres-carrefour-8-unidades-de-18-g/R-526539455/p"
+      },
+      "top_3": [
+        {
+          "producto": "café soluble",
+          "precio": "2.75€",
+          "precio_kg": "19,10 €/kg",
+          "descripción": "Café soluble cappuccino vainilla en sobres Carrefour 8 unidades de 18 g.",
+          "oferta": false,
+          "url": "https://www.carrefour.es/supermercado/cafe-soluble-cappuccino-vainilla-en-sobres-carrefour-8-unidades-de-18-g/R-526539455/p"
+        },
+        {
+          "producto": "café soluble",
+          "precio": "3.19€",
+          "precio_kg": "19,94 €/kg",
+          "descripción": "Café soluble con leche y azúcar 3 en 1 Nestlé pack de 10 sobres de 16 g.",
+          "oferta": false,
+          "url": "https://www.carrefour.es/supermercado/cafe-soluble-con-leche-y-azucar-3-en-1-nestle-pack-de-10-sobres-de-16-g/R-646101894/p"
+        },
+        {
+          "producto": "café soluble",
+          "precio": "5.19€",
+          "precio_kg": "20,76 €/kg",
+          "descripción": "Café soluble cappuccino Nescafé Gold 250 g.",
+          "oferta": false,
+          "url": "https://www.carrefour.es/supermercado/cafe-soluble-cappuccino-nescafe-gold-250-g/R-521003088/p"
+        }
+      ]
+    }
+  },
+  {
+    "item": "avena integral",
+    "resultado": null
+  },
+  {
+    "item": "bebida vegetal b12 calcio",
+    "resultado": null
+  },
+  {
+    "item": "fruta más barata",
+    "resultado": null
+  },
+  {
+    "item": "frutos secos más baratos",
+    "resultado": null
+  },
+  {
+    "item": "arroz integral",
+    "resultado": null
+  },
+  {
+    "item": "garbanzos/lentejas/alubias cocidos",
+    "resultado": null
+  },
+  {
+    "item": "brócoli",
+    "resultado": null
+  },
+  {
+    "item": "tomate",
+    "resultado": null
+  },
+  {
+    "item": "aceite de oliva",
+    "resultado": null
+  },
+  {
+    "item": "harina de garbanzo",
+    "resultado": null
+  },
+  {
+    "item": "lechuga",
+    "resultado": null
+  },
+  {
+    "item": "tomate cherry",
+    "resultado": null
+  },
+  {
+    "item": "espinacas frescas",
+    "resultado": null
+  },
+  {
+    "item": "pimiento rojo",
+    "resultado": null
+  },
+  {
+    "item": "tofu/seitan/tempeh",
+    "resultado": null
+  },
+  {
+    "item": "pan integral",
+    "resultado": null
+  },
+  {
+    "item": "spaghetti/arroz integral",
+    "resultado": null
+  },
+  {
+    "item": "salsa de tomate sin azúcar",
+    "resultado": null
+  },
+  {
+    "item": "quinoa",
+    "resultado": null
+  },
+  {
+    "item": "pepino",
+    "resultado": null
+  },
+  {
+    "item": "calabacín",
+    "resultado": null
+  },
+  {
+    "item": "yogurt de soja sin azúcar",
+    "resultado": null
+  },
+  {
+    "item": "puerro",
+    "resultado": null
+  },
+  {
+    "item": "apio",
+    "resultado": null
+  },
+  {
+    "item": "aguacate",
+    "resultado": null
+  },
+  {
+    "item": "cebolla roja/morada",
+    "resultado": null
+  },
+  {
+    "item": "champiñones",
+    "resultado": null
+  },
+  {
+    "item": "patata",
+    "resultado": null
+  },
+  {
+    "item": "aceite de coco",
+    "resultado": null
+  },
+  {
+    "item": "guisantes y maíz lata",
+    "resultado": null
+  },
+  {
+    "item": "salsa de soja light",
+    "resultado": null
+  },
+  {
+    "item": "soja texturizada",
+    "resultado": null
+  },
+  {
+    "item": "gel lavavajillas somat",
+    "resultado": null
+  }
+]
